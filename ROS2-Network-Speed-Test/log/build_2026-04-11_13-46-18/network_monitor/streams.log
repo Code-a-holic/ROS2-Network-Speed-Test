@@ -1,0 +1,39 @@
+[0.538s] Invoking command in '/home/shraveen/Desktop/robotics/course3_ws/src/network_monitor': PYTHONPATH=/home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/network_monitor build --build-base /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build install --record /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/install.log --single-version-externally-managed install_data
+[0.685s] running egg_info
+[0.686s] creating ../../build/network_monitor/network_monitor.egg-info
+[0.686s] writing ../../build/network_monitor/network_monitor.egg-info/PKG-INFO
+[0.686s] writing dependency_links to ../../build/network_monitor/network_monitor.egg-info/dependency_links.txt
+[0.686s] writing entry points to ../../build/network_monitor/network_monitor.egg-info/entry_points.txt
+[0.686s] writing requirements to ../../build/network_monitor/network_monitor.egg-info/requires.txt
+[0.686s] writing top-level names to ../../build/network_monitor/network_monitor.egg-info/top_level.txt
+[0.686s] writing manifest file '../../build/network_monitor/network_monitor.egg-info/SOURCES.txt'
+[0.689s] reading manifest file '../../build/network_monitor/network_monitor.egg-info/SOURCES.txt'
+[0.689s] writing manifest file '../../build/network_monitor/network_monitor.egg-info/SOURCES.txt'
+[0.689s] running build
+[0.689s] running build_py
+[0.690s] creating /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build
+[0.690s] creating /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib
+[0.690s] creating /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor
+[0.690s] copying network_monitor/network_fielder.py -> /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor
+[0.690s] copying network_monitor/net_monitor.py -> /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor
+[0.690s] copying network_monitor/__init__.py -> /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor
+[0.690s] running install
+[0.690s] running install_lib
+[0.691s] creating /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor
+[0.691s] copying /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor/network_fielder.py -> /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor
+[0.691s] copying /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor/net_monitor.py -> /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor
+[0.691s] copying /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor/__init__.py -> /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor
+[0.691s] byte-compiling /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor/network_fielder.py to network_fielder.cpython-310.pyc
+[0.692s] byte-compiling /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor/net_monitor.py to net_monitor.cpython-310.pyc
+[0.693s] byte-compiling /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor/__init__.py to __init__.cpython-310.pyc
+[0.693s] running install_data
+[0.693s] creating /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/share/ament_index
+[0.693s] creating /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/share/ament_index/resource_index
+[0.693s] creating /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/share/ament_index/resource_index/packages
+[0.693s] copying resource/network_monitor -> /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/share/ament_index/resource_index/packages
+[0.693s] copying package.xml -> /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/share/network_monitor
+[0.693s] running install_egg_info
+[0.694s] Copying ../../build/network_monitor/network_monitor.egg-info to /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor-0.0.0-py3.10.egg-info
+[0.695s] running install_scripts
+[0.709s] writing list of installed files to '/home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/install.log'
+[0.728s] Invoked command in '/home/shraveen/Desktop/robotics/course3_ws/src/network_monitor' returned '0': PYTHONPATH=/home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/network_monitor build --build-base /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build install --record /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/install.log --single-version-externally-managed install_data

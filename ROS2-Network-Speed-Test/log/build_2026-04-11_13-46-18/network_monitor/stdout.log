@@ -1,0 +1,37 @@
+running egg_info
+creating ../../build/network_monitor/network_monitor.egg-info
+writing ../../build/network_monitor/network_monitor.egg-info/PKG-INFO
+writing dependency_links to ../../build/network_monitor/network_monitor.egg-info/dependency_links.txt
+writing entry points to ../../build/network_monitor/network_monitor.egg-info/entry_points.txt
+writing requirements to ../../build/network_monitor/network_monitor.egg-info/requires.txt
+writing top-level names to ../../build/network_monitor/network_monitor.egg-info/top_level.txt
+writing manifest file '../../build/network_monitor/network_monitor.egg-info/SOURCES.txt'
+reading manifest file '../../build/network_monitor/network_monitor.egg-info/SOURCES.txt'
+writing manifest file '../../build/network_monitor/network_monitor.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build
+creating /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib
+creating /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor
+copying network_monitor/network_fielder.py -> /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor
+copying network_monitor/net_monitor.py -> /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor
+copying network_monitor/__init__.py -> /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor
+running install
+running install_lib
+creating /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor
+copying /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor/network_fielder.py -> /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor
+copying /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor/net_monitor.py -> /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor
+copying /home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/build/lib/network_monitor/__init__.py -> /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor
+byte-compiling /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor/network_fielder.py to network_fielder.cpython-310.pyc
+byte-compiling /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor/net_monitor.py to net_monitor.cpython-310.pyc
+byte-compiling /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/share/ament_index
+creating /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/share/ament_index/resource_index
+creating /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/share/ament_index/resource_index/packages
+copying resource/network_monitor -> /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/share/ament_index/resource_index/packages
+copying package.xml -> /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/share/network_monitor
+running install_egg_info
+Copying ../../build/network_monitor/network_monitor.egg-info to /home/shraveen/Desktop/robotics/course3_ws/install/network_monitor/lib/python3.10/site-packages/network_monitor-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/shraveen/Desktop/robotics/course3_ws/build/network_monitor/install.log'

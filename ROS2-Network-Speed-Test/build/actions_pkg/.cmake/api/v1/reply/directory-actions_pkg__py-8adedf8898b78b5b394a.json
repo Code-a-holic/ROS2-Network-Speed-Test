@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "actions_pkg__py",
+		"source" : "/home/shraveen/Desktop/robotics/course3_ws/build/actions_pkg/actions_pkg__py"
+	}
+}

@@ -1,0 +1,4 @@
+[console_scripts]
+net_monitor = network_monitor.net_monitor:main
+network_fielder = network_monitor.network_fielder:main
+

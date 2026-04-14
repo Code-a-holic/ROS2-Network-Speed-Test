@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-be95a00a6217590a6450.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "actions_pkg__py",
+					"jsonFile" : "directory-actions_pkg__py-8adedf8898b78b5b394a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/shraveen/Desktop/robotics/course3_ws/build/actions_pkg/actions_pkg__py",
+					"targetIndexes" : 
+					[
+						2
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "actions_pkg",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg-bde7b1d23f1f1a929841.json",
+					"name" : "actions_pkg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg__cpp-8f87d73a7054f8b35271.json",
+					"name" : "actions_pkg__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "actions_pkg__py::@78589e69058b05b36794",
+					"jsonFile" : "target-actions_pkg__py-a22c1bade760a42a328e.json",
+					"name" : "actions_pkg__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg__rosidl_generator_c-72805af49eb7617ab04e.json",
+					"name" : "actions_pkg__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg__rosidl_generator_py-b408b640c12a63970b7f.json",
+					"name" : "actions_pkg__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg__rosidl_typesupport_c-7ec5ed094902876ffe7e.json",
+					"name" : "actions_pkg__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg__rosidl_typesupport_c__pyext-f11028a2f7eec2059fad.json",
+					"name" : "actions_pkg__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg__rosidl_typesupport_cpp-6322a37bf3820e422620.json",
+					"name" : "actions_pkg__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg__rosidl_typesupport_fastrtps_c-c6424c0a14a26636f515.json",
+					"name" : "actions_pkg__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg__rosidl_typesupport_fastrtps_c__pyext-17757f17f5ed5aa13570.json",
+					"name" : "actions_pkg__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg__rosidl_typesupport_fastrtps_cpp-e017a8635677cbde682f.json",
+					"name" : "actions_pkg__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg__rosidl_typesupport_introspection_c-34267cf776c42947e08a.json",
+					"name" : "actions_pkg__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg__rosidl_typesupport_introspection_c__pyext-3d5cc6ff1681a58957dc.json",
+					"name" : "actions_pkg__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg__rosidl_typesupport_introspection_cpp-61cb19d7aee29f1aea41.json",
+					"name" : "actions_pkg__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "actions_pkg_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-actions_pkg_uninstall-9de4f4921beb7e6e8f79.json",
+					"name" : "actions_pkg_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_actions_pkg_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_actions_pkg_egg-1303582e1f55a1c8c420.json",
+					"name" : "ament_cmake_python_build_actions_pkg_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_actions_pkg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_actions_pkg-24d1360a069bf5de2ce6.json",
+					"name" : "ament_cmake_python_copy_actions_pkg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-cb8026ae50834dfcbede.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/shraveen/Desktop/robotics/course3_ws/build/actions_pkg",
+		"source" : "/home/shraveen/Desktop/robotics/course3_ws/src/actions_pkg"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
